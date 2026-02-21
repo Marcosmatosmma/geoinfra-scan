@@ -1,0 +1,24 @@
+R:
+- - 0.9999619230641713
+  - 0.0009121713452956546
+  - 0.008678730623841365
+- - 0.008726535498373935
+  - -0.10452448314406544
+  - -0.9944840270218831
+- - 0.0
+  - 0.9945218953682733
+  - -0.10452846326765355
+T:
+- 0.02
+- -0.48
+- -0.08
+euler_deg:
+  rx_roll: 96.0
+  ry_pitch: 0.0
+  rz_yaw: 0.5
+intrinsic_yaml: /home/suple/Documentos/geoinfra_360/src/calibracao/calibracao_camera.yaml
+rms_intrinsic: 0.7937460530196762
+lidar_ip: 192.168.1.100
+lidar_port: 2368
+camera_url: http://192.168.1.202:5000/api/stream
+generated_at: '2026-02-21 18:34:07'

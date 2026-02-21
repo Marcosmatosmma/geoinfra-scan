@@ -1,0 +1,44 @@
+# ── Imagens de calibração ─────────────────────────────────────────────────────
+src/calibracao/imagens/*.jpg
+src/calibracao/imagens/*.jpeg
+src/calibracao/imagens/*.png
+# mantém a pasta no repositório
+!src/calibracao/imagens/.gitkeep
+
+# ── Nuvens de pontos capturadas ───────────────────────────────────────────────
+src/velodyne/capturas/*.pcd
+src/velodyne/capturas/*.ply
+src/velodyne/capturas/*.csv
+!src/velodyne/capturas/.gitkeep
+
+# ── Imagens de medição salvas ─────────────────────────────────────────────────
+src/fusao/medicao_*.jpg
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Ambiente virtual ──────────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Dados e modelos grandes ───────────────────────────────────────────────────
+*.pt
+*.pth
+*.onnx
+*.weights
+treinamentos/*.pt
+treinamentos/*.pth
+
+# ── Sistema ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

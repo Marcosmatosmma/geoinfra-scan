@@ -1,0 +1,26 @@
+# requirements.txt — Dependências do projeto GeoInfra 360
+# Gerado em: 2026-02-19
+#
+# Instalar com:
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+#
+# ── Computação numérica ────────────────────────────────────────────────────
+numpy
+
+# ── Jupyter / Notebooks ────────────────────────────────────────────────────
+jupyter
+ipykernel
+ipywidgets
+ipympl           # backend matplotlib interativo no Jupyter (%matplotlib widget)
+
+# ── Visualização ───────────────────────────────────────────────────────────
+plotly
+anywidget       # necessário para plotly FigureWidget no Jupyter
+matplotlib
+open3d          # visualização 3D de nuvem de pontos em janela nativa
+
+# ── Câmera / Stream de vídeo ───────────────────────────────────────────────
+opencv-python   # decodificação de frames JPEG do stream MJPEG (cv2.imdecode)
+requests        # leitura do stream HTTP MJPEG da câmera Raspberry Pi 5
+pyyaml          # salvar/ler parâmetros de calibração de câmera em YAML
