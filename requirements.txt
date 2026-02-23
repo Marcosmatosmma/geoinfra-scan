@@ -24,3 +24,6 @@ open3d          # visualização 3D de nuvem de pontos em janela nativa
 opencv-python   # decodificação de frames JPEG do stream MJPEG (cv2.imdecode)
 requests        # leitura do stream HTTP MJPEG da câmera Raspberry Pi 5
 pyyaml          # salvar/ler parâmetros de calibração de câmera em YAML
+
+# -- Yolo
+ultralytics  # modelo YOLOv8 para detecção de objetos (opcional, mas recomendado para detecção de veículos)

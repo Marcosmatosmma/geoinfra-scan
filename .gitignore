@@ -2,8 +2,15 @@
 src/calibracao/imagens/*.jpg
 src/calibracao/imagens/*.jpeg
 src/calibracao/imagens/*.png
-# mantém a pasta no repositório
 !src/calibracao/imagens/.gitkeep
+
+# ── Imagens YOLO (todas as pastas dentro de yolo/) ────────────────────────────
+src/processamento-img/yolo/imagens_teste/
+src/processamento-img/yolo/com-defeitos/
+src/processamento-img/yolo/sem-defeitos/
+src/processamento-img/yolo/*.jpg
+src/processamento-img/yolo/*.png
+src/processamento-img/yolo/*.jpeg
 
 # ── Nuvens de pontos capturadas ───────────────────────────────────────────────
 src/velodyne/capturas/*.pcd
